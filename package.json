@@ -1,0 +1,10 @@
+{
+  "name": "roblox-group-image-uploader",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Bulk upload image assets to a Roblox group via Open Cloud Assets API.",
+  "scripts": {
+    "upload": "node upload-images.mjs --help"
+  }
+}

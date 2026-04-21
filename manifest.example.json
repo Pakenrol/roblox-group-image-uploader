@@ -1,0 +1,9 @@
+{
+  "banner01.png": {
+    "displayName": "Banner 01",
+    "description": "Main group banner"
+  },
+  "folder/banner02.png": {
+    "displayName": "Banner 02"
+  }
+}
